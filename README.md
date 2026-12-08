@@ -1,97 +1,99 @@
-<div align="center">
-
-<img width="100%" alt="Sakura lavender header" src="https://capsule-render.vercel.app/api?type=waving&color=0:F8DCE8,35:EED8F2,70:D5C8F0,100:C7B6E6&height=180&section=header&text=Goutam%20Bohra&fontSize=34&fontColor=5C4D73&animation=fadeIn&fontAlignY=34&desc=Mewtwo%20%E2%80%A2%20beginner%20%E2%80%A2%20learning%20programming%20one%20step%20at%20a%20time&descAlignY=54&descSize=14" />
-
-<sub>はじめまして · nice to meet you</sub>
-
-# Hey, I'm Goutam 👋
-### also known as **Mewtwo**
-
-A student from India, just starting out with programming.
-I like simple interfaces, Android stuff, open-source projects, and learning by trying things myself.
-
-<p>
-  <img src="https://img.shields.io/badge/beginner-soft%20start-F7E1EA?style=for-the-badge&logo=bookstack&logoColor=8D6783&labelColor=FBEAF0" alt="Beginner" />
-  <img src="https://img.shields.io/badge/currently-learning%20the%20basics-EADCF6?style=for-the-badge&logo=gradle&logoColor=796196&labelColor=F4ECFB" alt="Learning the basics" />
-  <a href="https://github.com/mewtwokun"><img src="https://img.shields.io/badge/GitHub-mewtwokun-E6D8F4?style=for-the-badge&logo=github&logoColor=66557F&labelColor=F2EAF9" alt="GitHub profile" /></a>
-</p>
-
-</div>
-
----
 
 <div align="center">
 
-### 𓂃 about me
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F7D9E6,50:E3CDEE,100:B9A4D8&height=180&section=header&text=Mewtwo&fontSize=48&fontColor=68537F&fontAlignY=36&animation=fadeIn" />
 
-</div>
+<sub>はじめまして、よろしくお願いします。</sub>
 
-- I’m **not a dev yet** — still learning slowly and keeping things simple.
-- I enjoy exploring **apps, UI ideas, small project changes, and open source**.
-- Most of my time outside that goes into **anime, music, astronomy, and Formula 1**.
+# Hey, I'm Goutam!
 
-<div align="center">
+Also known as **Mewtwo**.
 
-<p>
-  <img src="https://img.shields.io/badge/Anime-F8D9E6?style=for-the-badge&logo=anilist&logoColor=A25B7B&labelColor=FDECF2" alt="Anime" />
-  <img src="https://img.shields.io/badge/Music-E9DDF8?style=for-the-badge&logo=musicbrainz&logoColor=7A6195&labelColor=F5EEFC" alt="Music" />
-  <img src="https://img.shields.io/badge/Astronomy-E1E8F7?style=for-the-badge&logo=stellarium&logoColor=62759B&labelColor=F0F4FB" alt="Astronomy" />
-  <img src="https://img.shields.io/badge/Formula%201-F9DDE7?style=for-the-badge&logo=f1&logoColor=A85D7C&labelColor=FDECF2" alt="Formula 1" />
-</p>
+A student from India, learning the basics of programming.  
+Interested in Android, UI design and open-source projects.
 
-</div>
+<br/>
 
----
+[![GitHub](https://img.shields.io/badge/GitHub-frmewtwo-927BAE?style=flat-square&logo=github&logoColor=white&labelColor=76618F)](https://github.com/frmewtwo)
+![Student](https://img.shields.io/badge/Student-C58CA7?style=flat-square&logo=bookstack&logoColor=white)
+![Beginner](https://img.shields.io/badge/Still%20Learning-A18BBE?style=flat-square&logo=codecademy&logoColor=white)
+![Open Source](https://img.shields.io/badge/Open%20Source-BE8DA8?style=flat-square&logo=opensourceinitiative&logoColor=white)
 
-<div align="center">
+<br/>
 
-### 𓂃 open-source contributions
+`✿ ─────────────── ✿`
 
-<a href="https://github.com/Spyou/Zangetsu"><img src="https://img.shields.io/badge/Zangetsu-spyou%2Fzangetsu-D9C8F0?style=for-the-badge&logo=github&logoColor=5C4D73&labelColor=F1E9FA" alt="Zangetsu" /></a>
-<a href="https://github.com/Spyou/Zangetsu/pulls?q=is%3Apr+author%3Amewtwokun"><img src="https://img.shields.io/badge/my%20PRs-view%20contributions-F6D9E6?style=for-the-badge&logo=git&logoColor=9B5F7B&labelColor=FDECF2" alt="My Zangetsu contributions" /></a>
+### About me
 
-</div>
+I'm still a beginner at programming and enjoy experimenting  
+with apps, exploring interfaces and learning how things work.
 
-**Zangetsu** is an open-source app for anime, movies, manga and light novels.
-I’ve contributed to it while learning, especially around **UI and player-related changes**.
+Outside of programming, I'm into anime, music,  
+discord and Doomscrolling.
 
-<div align="center">
+![Anime](https://img.shields.io/badge/Anime-C58CA7?style=for-the-badge&logo=anilist&logoColor=white)
+![Music](https://img.shields.io/badge/Music-A18BBE?style=for-the-badge&logo=musicbrainz&logoColor=white)
+![Astronomy](https://img.shields.io/badge/Astronomy-8D9BBC?style=for-the-badge&logo=stellarium&logoColor=white)
+![Formula 1](https://img.shields.io/badge/Formula%201-BE8DA8?style=for-the-badge&logo=f1&logoColor=white)
 
-<sub>a project I genuinely like, not just something random added for decoration</sub>
+<br/>
 
-</div>
+`✿ ─────────────── ✿`
 
----
+### Open-source contributions
 
-<div align="center">
-
-### ✿ waguri corner
-
-### 薫る花は凛と咲く
-**The Fragrant Flower Blooms with Dignity**
-
-<a href="https://kaoruhana-anime.com/special/share_kaoruko/">
-  <img src="https://kaoruhana-anime.com/special/share_kaoruko/ogp/ogp_scene2.jpg" width="460" alt="Kaoruko Waguri official anime visual" />
+<a href="https://github.com/Spyou/Zangetsu">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Spyou/Zangetsu/HEAD/assets/brand/zangetsu-logo-for-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Spyou/Zangetsu/HEAD/assets/brand/zangetsu-logo-for-light.png">
+    <img width="220" src="https://raw.githubusercontent.com/Spyou/Zangetsu/HEAD/assets/brand/zangetsu-logo-for-light.png" alt="Zangetsu">
+  </picture>
 </a>
 
-<p>
-  <img src="https://img.shields.io/badge/Kaoruko%20Waguri-official%20art-F8D8E7?style=for-the-badge&logo=starship&logoColor=A15E7C&labelColor=FDECF2" alt="Kaoruko Waguri" />
-  <img src="https://img.shields.io/badge/vibe-soft%20%26%20calm-E7DBF7?style=for-the-badge&logo=sparkles&logoColor=7B6396&labelColor=F4ECFB" alt="Soft and calm vibe" />
-</p>
+An open-source app for anime, movies, manga and light novels.
 
-<sub>和栗 薫子 · Kaoruko Waguri · image linked from the official anime site</sub>
+I contribute to Zangetsu while learning, mostly exploring  
+UI improvements and media player features.
 
-</div>
+[![Zangetsu](https://img.shields.io/badge/Zangetsu-Repository-927BAE?style=for-the-badge&logo=github&logoColor=white&labelColor=76618F)](https://github.com/Spyou/Zangetsu)
+[![Contributions](https://img.shields.io/badge/My-Contributions-C58CA7?style=for-the-badge&logo=git&logoColor=white&labelColor=A87590)](https://github.com/Spyou/Zangetsu/pulls?q=is%3Apr+author%3Afrmewtwo)
 
----
+[![Stars](https://img.shields.io/github/stars/Spyou/Zangetsu?style=flat-square&color=C58CA7&labelColor=76618F)](https://github.com/Spyou/Zangetsu/stargazers)
 
-<div align="center">
+<br/>
 
-<a href="https://github.com/mewtwokun?tab=repositories"><img src="https://img.shields.io/badge/repositories-see%20my%20work-E8DCF7?style=for-the-badge&logo=github&logoColor=66557F&labelColor=F4ECFB" alt="Repositories" /></a>
-<a href="https://github.com/pulls?q=is%3Apr+author%3Amewtwokun+is%3Apublic"><img src="https://img.shields.io/badge/public%20contributions-view%20PRs-F8DCE7?style=for-the-badge&logo=git&logoColor=A05D7A&labelColor=FDECF2" alt="Public contributions" /></a>
+`✿ ─────────────── ✿`
 
-<br /><br />
+### 薫る花は凛と咲く
 
-<img width="100%" alt="Sakura lavender footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:F8DCE8,35:EED8F2,70:D5C8F0,100:C7B6E6&height=110&section=footer" />
+*The Fragrant Flower Blooms with Dignity*
+
+<a href="https://kaoruhana-anime.com/special/share_kaoruko/">
+  <img src="https://kaoruhana-anime.com/special/share_kaoruko/ogp/ogp_scene2.jpg" width="480" alt="Kaoruko Waguri — Official anime artwork" />
+</a>
+
+<br/>
+
+![Waguri](https://img.shields.io/badge/和栗%20薫子-Kaoruko%20Waguri-C58CA7?style=flat-square&labelColor=A87590)
+![Kaoru Hana](https://img.shields.io/badge/Kaoru%20Hana-✿-A18BBE?style=flat-square&labelColor=76618F)
+
+<sub><a href="https://kaoruhana-anime.com/special/share_kaoruko/">Official anime artwork</a></sub>
+
+<br/>
+
+`✿ ─────────────── ✿`
+
+<br/>
+
+*"What I cannot create, I do not understand."*
+
+<sub>— Richard Feynman</sub>
+
+<br/><br/>
+
+[![Repositories](https://img.shields.io/badge/Repositories-927BAE?style=flat-square&logo=github&logoColor=white)](https://github.com/frmewtwo?tab=repositories)
+[![Pull Requests](https://img.shields.io/badge/Pull%20Requests-C58CA7?style=flat-square&logo=git&logoColor=white)](https://github.com/pulls?q=is%3Apr+author%3Afrmewtwo+is%3Apublic)
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F7D9E6,50:E3CDEE,100:B9A4D8&height=110&section=footer" />
 
 </div>
